@@ -1,0 +1,39 @@
+baseURL = "https://example.org/"
+languageCode = "zh-cn"
+defaultContentLanguage = "zh"
+title = "愿枫"
+theme = "PaperMod"
+
+enableRobotsTXT = true
+hasCJKLanguage = true
+
+[params]
+  author = "愿枫"
+  description = "Web 安全学习记录：靶场复现、漏洞原理与脚本工具"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+
+  [params.homeInfoParams]
+    Title = "你好，我是愿枫"
+    Content = "网安专业大一。这里记录 Web 安全的靶场复现、漏洞原理和脚本工具。"
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "文章"
+    url = "/posts/"
+    weight = 10
+  [[menu.main]]
+    identifier = "about"
+    name = "关于"
+    url = "/about/"
+    weight = 20
+
+[markup]
+  [markup.highlight]
+    noClasses = false
