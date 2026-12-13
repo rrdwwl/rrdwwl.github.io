@@ -28,12 +28,6 @@ hasCJKLanguage = true
     name = "文章"
     url = "/posts/"
     weight = 10
-  [[menu.main]]
-    identifier = "about"
-    name = "关于"
-    url = "/about/"
-    weight = 20
-
 [markup]
   [markup.highlight]
     noClasses = false
