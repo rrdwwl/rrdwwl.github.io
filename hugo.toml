@@ -17,10 +17,15 @@ hasCJKLanguage = true
   ShowBreadCrumbs = true
   ShowCodeCopyButtons = true
   ShowToc = true
+  ShowFullTextinRSS = true
 
   [params.homeInfoParams]
     Title = "你好，我是愿枫"
     Content = "网安专业大一。这里记录 Web 安全的靶场复现、漏洞原理和脚本工具。"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/rrdwwl"
 
 [menu]
   [[menu.main]]
@@ -28,6 +33,14 @@ hasCJKLanguage = true
     name = "文章"
     url = "/posts/"
     weight = 10
+  [[menu.main]]
+    identifier = "tags"
+    name = "标签"
+    url = "/tags/"
+    weight = 20
+
 [markup]
   [markup.highlight]
     noClasses = false
+  [markup.goldmark.renderer]
+    unsafe = false
